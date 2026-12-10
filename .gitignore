@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.db
+receipts_export.csv
+api_config.py
+gcloud_key.json
